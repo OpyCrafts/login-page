@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(./image/login-page.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  backdrop-filter: blur(px);
+  height: 100vb;
+}
+
+.container {
+  border-radius: 10px;
+  background-image: url(./image/login-page.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: 0px 1px 10px #4ce4df;
+  position: relative;
+  color: white;
+  padding: 1rem 2rem;
+  width: 30rem;
+  height: 70vh;
+  margin: 5rem auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container h1 {
+  color: #4ce4df;
+  margin-top: 0;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  font-size: 3rem;
+}
+
+.input-group input {
+  background: transparent;
+  margin: 2rem 0;
+  border: 0px;
+  border-bottom: 2px solid #4ce4df;
+  width: 100%;
+  height: 2rem;
+  padding: 1rem;
+  font-weight: bold;
+  color: #4ce4df;
+}
+
+.input-group input:focus {
+  outline: 0px;
+}
+
+.input-group input:focus::placeholder {
+  transform: translateY(-10px);
+  z-index: ;
+}
+
+.input-group span {
+  position: absolute;
+  right: 17px;
+  font-size: 14px;
+  color: white;
+}
+
+.input-menu {
+  margin: 10px 0 0 0;
+  display: inline-block;
+}
+
+.input-group input::placeholder {
+  color: #4ce4df;
+}
+
+.btn {
+  width: 20rem;
+  height: 2rem;
+  background-color: #4ce4df;
+  border: 5px solid #4ce4df;
+  margin: 1.2rem 10px;
+  border-radius: 10px;
+}
+
+.pp a {
+  color: #4ce4df;
+}
+
+p {
+  font-size: 14px;
+}
+
+.button input {
+  background-color: #4ce4df;
+  border-radius: 10px;
+  border: 2px solid black;
+  width: 60%;
+  height: 30px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
